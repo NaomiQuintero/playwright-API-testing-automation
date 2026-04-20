@@ -1,0 +1,13 @@
+{
+    "cartId1": 1,
+    "nonExistentUserId": 9999,
+    "validProductData": {
+        "userId": 1,
+        "products": [
+            {
+                "id": 1,
+                "quantity": 1
+            }
+        ]
+    }
+}

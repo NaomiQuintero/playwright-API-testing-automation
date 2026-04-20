@@ -1,0 +1,27 @@
+{
+  "name": "api-testing",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test",
+    "report": "playwright show-report",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "playwright",
+    "api-testing",
+    "typescript",
+    "qa-automation",
+    "sdet",
+    "portfolio"
+  ],
+  "author": "Naomi Quintero",
+  "license": "ISC",
+  "description": "Test suite for API testing using Playwright and TypeScript for portfolio",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  }
+}

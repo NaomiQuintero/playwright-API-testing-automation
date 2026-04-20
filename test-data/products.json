@@ -1,0 +1,8 @@
+{
+    "product1Data":{
+        "id": 1,
+        "title": "Essence Mascara Lash Princess",
+        "price": 9.99
+    },
+    "nonExistentProductId": 9999
+}

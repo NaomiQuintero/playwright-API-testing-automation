@@ -1,0 +1,20 @@
+{
+    "userData":{
+        "firstName": "Carol",
+        "lastName": "Doe",
+        "age": 25
+    },
+    "userDataId1": {
+        "id": 1,
+      "firstName": "Emily",
+      "lastName": "Johnson",
+      "maidenName": "Smith",
+      "age": 29,
+      "gender": "female",
+      "email": "emily.johnson@x.dummyjson.com"
+    },
+    "invalidUser": {
+        "userId": 9999,
+        "firstName": "Coraline"
+    }
+}

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "types": ["@playwright/test", "node"],
+    "resolveJsonModule": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true
+  },
+  "include": ["tests","utils", "config", "fixtures", "playwright.config.ts"],
+  "exclude": ["node_modules", "playwright-report", "test-results"]
+}
